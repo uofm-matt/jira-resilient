@@ -2,7 +2,9 @@
 
 All notable changes will be documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## 2026-11-28
+## [0.8.1] — 2026-11-28
+
+### Security
 
 - Raised `urllib3` floor to `>=2.8.0` and re-locked certifi 2026.4.22 -> 2026.11.20 and urllib3 2.7.0 -> 2.8.0 — pip-audit flagged PYSEC-2026-4320 (certifi) and three urllib3 advisories.
 

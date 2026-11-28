@@ -41,7 +41,7 @@ from jira_resilient.exceptions import (
 )
 from jira_resilient.jql import build_jql, project_clause
 
-__version__ = "0.8.0"
+__version__ = "0.8.1"
 
 __all__ = [
     "JiraAuthError",
