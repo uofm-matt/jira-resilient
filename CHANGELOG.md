@@ -2,6 +2,10 @@
 
 All notable changes will be documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-11-28
+
+- Raised `urllib3` floor to `>=2.8.0` and re-locked certifi 2026.4.22 -> 2026.11.20 and urllib3 2.7.0 -> 2.8.0 — pip-audit flagged PYSEC-2026-4320 (certifi) and three urllib3 advisories.
+
 ## [0.8.0] — 2026-08-08
 
 Everything here came from running the library against a real 170,000-issue JIRA Server for the
