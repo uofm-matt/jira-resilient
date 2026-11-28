@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "jira-resilient"
-version = "0.8.0"
+version = "0.8.1"
 description = "Resilient JIRA Server data extraction at scale — seek pagination, reindex-aware recovery, three-tier resilient issue fetch."
 readme = "README.md"
 license = { text = "MIT" }
@@ -25,7 +25,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
-dependencies = ["requests>=2.31", "urllib3>=2"]
+dependencies = ["requests>=2.31", "urllib3>=2.8.0"]
 
 [project.optional-dependencies]
 dev = [
